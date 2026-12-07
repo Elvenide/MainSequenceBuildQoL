@@ -40,7 +40,7 @@ local function IsInStationCached(pc)
         return CachedStationCheck.inStation
     end
     CachedStationCheck.time = now
-    local inSt = StationData.IsPlayerInStation(pc)
+    local inSt = StationData.IsPlayerInStationFast(pc)
     CachedStationCheck.inStation = (inSt == true)
     return CachedStationCheck.inStation
 end
