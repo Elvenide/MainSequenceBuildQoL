@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="icon.png" alt="Elvenide's Build QoL" width="128" height="128" />
+</p>
+
 # Elvenide's Build QoL
 
 **Elvenide's Build QoL** is a building quality-of-life mod for **Main Sequence** adding mouse scroll-wheel rotation for machines and conveyors, plus hotbar craftable build counts from your inventory, built with UE4SS Lua.
